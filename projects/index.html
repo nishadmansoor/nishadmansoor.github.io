@@ -36,8 +36,8 @@
             } catch (e) { }
         })();
     </script>
-    <link rel="stylesheet" href="/style.css?v=225">
-    <script src="/script.js?v=225" defer></script>
+    <link rel="stylesheet" href="/style.css?v=227">
+    <script src="/script.js?v=227" defer></script>
 </head>
 
 <body>
@@ -65,8 +65,7 @@
                          firing a save: in the nav it should behave like the three
                          links beside it. The button under the bio is the one that
                          downloads, and its label says so. -->
-                    <a href="/assets/NishadMansoor - Resume.pdf" target="_blank"
-                        rel="noopener">resume</a>
+                    <a href="/assets/NishadMansoor - Resume.pdf" target="_blank" rel="noopener">resume</a>
                 </nav>
                 <div class="masthead-utils">
                     <div class="social-row">
@@ -137,20 +136,21 @@
 
         <!-- EDIT ME: Easy Code has no screenshot yet; its figure column simply
              sits empty, which keeps its text aligned with the rows above. -->
-        <!-- One project takes the full width with its screenshot beside it,
-             two sit in a grid under it, the rest are rows. The tiers come
-             from the reference; what decides them here is how much each
-             project actually has to show. -->
-        <h3 class="group-label">featured</h3>
+        <!-- Two groups, split by what the work is rather than by how much it
+             has to show: the written-up research runs full width with its
+             figure alongside, the self-directed projects sit in a grid under
+             it. The status badge is gone from the research pair -- the group
+             heading says "research" directly above them, so the badge was
+             saying it twice. The grid keeps its badges, which say something
+             the heading does not. -->
+        <h3 class="group-label">research</h3>
         <article class="sheet sheet-featured">
             <div class="sheet-text">
                 <div class="sheet-head">
                     <h4><span class="caps">OrigamiBench</span></h4>
-                    <span class="sheet-status">research</span>
                 </div>
-                <p>A benchmark of 300+ origami folds built to test how well vision-language models reason
-                    about space &mdash; whether a model can tell what a sheet of paper becomes after a
-                    given fold.</p>
+                <p>A benchmark of 300+ origami folds built to test how well vision-language models understand
+                    spatial reasoning and pattern recognition using origami.</p>
                 <div class="project-stack">
                     <span>Python</span>
                     <span>vision-language models</span>
@@ -171,6 +171,39 @@
             </figure>
         </article>
 
+        <article class="sheet sheet-featured">
+            <div class="sheet-text">
+                <div class="sheet-head">
+                    <h4><span class="caps">Lost in Translation: Indonesian as a Hidden Pivot</span></h4>
+                </div>
+                <p>A study of whether LLMs translate Indonesia's low-resource local languages by leaning on Indonesian,
+                    the high-resource language they overlap with.</p>
+                <div class="project-stack">
+                    <span>Python</span>
+                    <span>LLMs</span>
+                    <span>multilingual NLP</span>
+                </div>
+                <div class="project-links">
+                    <a class="project-link" href="/assets/hidden-pivot-paper.pdf" target="_blank"
+                        rel="noopener"><span>Paper</span></a>
+                    <a class="project-link" href="/assets/acl2023poster.png" target="_blank"
+                        rel="noopener"><span>Poster</span></a>
+                </div>
+            </div>
+            <!-- The thumbnail is one figure from the poster, not the poster. At
+                 this column width the whole poster scales to ~22%, which puts its
+                 body text near 2px -- it read as grey texture. The source chart
+                 ships at full resolution inside the deck, so the card shows that
+                 and the poster itself stays one click away. -->
+            <figure class="sheet-figure">
+                <a href="/assets/acl2023poster.png" target="_blank" rel="noopener" title="Open full size">
+                    <img src="/assets/hidden-pivot-figure.webp" loading="lazy" decoding="async"
+                        alt="Bar chart of word groups in ten Indonesian local languages, ordered by closeness to Indonesian: shared, near-cognate, local-only and names or numbers, as a share of the test split">
+                </a>
+            </figure>
+        </article>
+
+        <h3 class="group-label">personal projects</h3>
         <div class="sheet-grid">
             <article class="sheet sheet-card">
                 <div class="sheet-head">

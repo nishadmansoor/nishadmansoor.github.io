@@ -1128,11 +1128,26 @@ section > h2 {
     align-items: start;
 }
 
+/* There is more than one featured card now, and the tier has no wrapper to
+   put a gap on -- the cards are siblings of the section. Matches the 1.25rem
+   the grid tier below uses, so the two tiers breathe the same. */
+.sheet-featured + .sheet-featured {
+    margin-top: 1.25rem;
+}
+
 .sheet-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.25rem;
     margin-top: 1.25rem;
+}
+
+/* The grid's top margin was there to hold it off the featured card above it.
+   Now a group heading sits in between, and that margin collapses against the
+   heading's own -- leaving the grid 1.25rem below its label where the research
+   cards sit 0.25rem below theirs. Zeroed so both groups hang the same way. */
+.group-label + .sheet-grid {
+    margin-top: 0;
 }
 
 /* Column, so the stack and links sit at the foot however tall the text is. */
