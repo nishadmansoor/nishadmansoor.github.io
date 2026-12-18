@@ -1267,6 +1267,14 @@ section > h2 {
     margin-bottom: 0.65rem;
 }
 
+/* Course attribution. Reads as part of the description -- same serif, size
+   and colour -- and is only held off it by the top margin. That margin
+   collapses against the description's 0.65rem bottom margin, so the gap is
+   this value, not the sum: about two blank lines at this size. */
+.sheet-featured .sheet-text > p.sheet-course {
+    margin-top: 1.6rem;
+}
+
 /* A chip now rather than a column: next to the title it reads as that
    project's state, which is what it always meant. */
 .sheet-status {
